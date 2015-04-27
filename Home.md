@@ -1,4 +1,4 @@
-# Narrative Structure Language (NSL 2.0)
+# Narrative Structure Language
 
 ## Overview
 
